@@ -8,8 +8,8 @@
     <div class="demo-viewer">
       <BuildingViewer
         :total-frames="125"
-        frame-prefix="/images/"
-        frame-extension=".jpg"
+        frame-prefix="/WEBP2/"
+        frame-extension=".webp"
         :frame-digits="3"
         :show-strip="true"
         :auto-rotate-speed="80"
